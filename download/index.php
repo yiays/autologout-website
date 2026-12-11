@@ -43,6 +43,10 @@ include('../includes/header.php');
       <em>You will need .Net Desktop Runtime 10.0.</em>
       You can download it <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0/runtime" target="_blank">here</a>.
     </p>
+    <p>
+      <em>You may need Windows App SDK.</em>
+      You can download it <a href="https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads" target="_blank">here</a>.
+    </p>
     <div class="smartdl"
          data-urltemplate="https://github.com/yiays/AutoLogout/releases/latest/download/AutoLogoutSetup-{arch}.{ext}"
          data-platforms="win/x64/exe,win/arm64/exe">
